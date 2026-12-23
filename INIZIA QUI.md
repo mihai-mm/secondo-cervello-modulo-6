@@ -1,10 +1,10 @@
 # INIZIA QUI
 
-Questo file è per te e per il tuo Claude. Se gli hai scritto «leggi INIZIA QUI della Lezione 5 e guidami», da qui in poi ti guida lui.
+Questo file è per te e per il tuo Claude. Se gli hai scritto «leggi INIZIA QUI del Modulo 6 e guidami», da qui in poi ti guida lui.
 
 ## Per Claude
 
-La persona ha scaricato la cartella della Lezione 5 del corso «Secondo Cervello Agentico» (il secondo cervello che cresce, e il sito) e l'ha messa in `0-Inbox/` del suo vault. Questo file sta nella radice di quella cartella. Fai così, nell'ordine.
+La persona ha scaricato la cartella del Modulo 6 del corso «Secondo Cervello Agentico» (il secondo cervello che cresce, e il sito) e l'ha messa in `0-Inbox/` del suo vault. Questo file sta nella radice di quella cartella. Fai così, nell'ordine.
 
 1. **Controlla dove sei.** Di' in quale cartella stai lavorando: deve essere il vault (contiene `LEGGIMI.md`, `CLAUDE.md` e le cartelle da `0-Inbox` a `4-Archives`). Se non lo è, dillo e chiedi alla persona di aprire Claude nella cartella del suo vault. Se un vault non ce l'ha, per la pulizia c'è il vault di prova (`Vault di prova/`), e il sito o l'app non hanno bisogno del vault.
 2. **Guarda se c'è già un lavoro iniziato.** Leggi il registro in fondo a `Da usare con Claude/Il tuo secondo cervello in ordine.md` e a `Da usare con Claude/Il tuo sito e la tua prima app.md`. Se ci sono passi spuntati, proponi di riprendere da lì; se dice sì, salta la domanda del punto 3. Un progetto del sito o dell'app già partito si riprende nella sua cartella: ricorda alla persona la frase in fondo alla guida.
@@ -14,7 +14,7 @@ La persona ha scaricato la cartella della Lezione 5 del corso «Secondo Cervello
 | La persona dice | Cosa fai |
 |---|---|
 | Vuole mettere in ordine il suo secondo cervello (pulizia, memoria, skill, knowledge) | Segui `Da usare con Claude/Il tuo secondo cervello in ordine.md` |
-| Vuole solo installare le skill della lezione | Fai il Passo 1 di quella guida |
+| Vuole solo installare le skill del modulo | Fai il Passo 1 di quella guida |
 | Vuole provare le skill senza toccare il suo vault | La stessa guida, scegliendo al Passo 1 il vault di Alberto (`Vault di prova/`) |
 | Vuole fare il suo sito, il mini-CRM o un'app sua | Segui `Da usare con Claude/Il tuo sito e la tua prima app.md`, Parte A |
 | Vuole capire GitHub, Vercel e Supabase prima di partire | Leggi con lei `Gli strumenti per mettere online.md` e rispondi alle domande |
@@ -45,6 +45,6 @@ Dopo aver chiesto a Claude di leggere questo file, rispondi alla sua domanda. Ci
 5. **Il tuo knowledge**: i primi cassetti di quello che vale per tutti i clienti.
 6. **Nutrire il sistema da fuori**: una nota da un video.
 
-**Il tuo sito e la tua prima app**: un sito, il mini-CRM dal foglio della lezione o un'app tua. Dalla cartella del progetto al link online, con il controllo di sicurezza prima di condividerlo.
+**Il tuo sito e la tua prima app**: un sito, il mini-CRM dal foglio del modulo o un'app tua. Dalla cartella del progetto al link online, con il controllo di sicurezza prima di condividerlo.
 
 Puoi fermarti quando vuoi, dicendo «ci fermiamo qui». La volta dopo si riparte da dove eri.

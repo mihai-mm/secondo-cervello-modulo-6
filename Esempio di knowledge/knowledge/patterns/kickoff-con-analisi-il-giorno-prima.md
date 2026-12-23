@@ -1,6 +1,6 @@
 ---
 tipo: pattern
-aggiornato: 2026-11-16
+aggiornato: 2026-12-18
 ---
 
 # Il kickoff va meglio se il cliente riceve l'analisi il giorno prima

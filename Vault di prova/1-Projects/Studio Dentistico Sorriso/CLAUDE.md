@@ -1,6 +1,6 @@
 ---
 tipo: progetto
-aggiornato: 2026-10-28
+aggiornato: 2026-12-02
 ---
 
 # CLAUDE.md - Studio Dentistico Sorriso

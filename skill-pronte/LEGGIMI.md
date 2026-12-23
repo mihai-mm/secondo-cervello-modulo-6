@@ -13,9 +13,9 @@ Quattro skill già scritte. Ognuna è una cartella con dentro `SKILL.md`: le ist
 
 Lavorano sul tuo secondo cervello, quindi vanno nel vault, in `.claude/skills/`, accanto alle procedure che hai già.
 
-Il modo più semplice è chiederlo a Claude, aperto nel vault: «installa nel vault le skill stato-vault, stato-memory e youtube-notes da skill-pronte della Lezione 5, e aggiungile alla tabella delle procedure nel CLAUDE.md». Claude ti dice cosa copia e dove, e aspetta il tuo sì. L'app chiede il permesso di scrivere in `.claude/`: va consentito.
+Il modo più semplice è chiederlo a Claude, aperto nel vault: «installa nel vault le skill stato-vault, stato-memory e youtube-notes da skill-pronte del Modulo 6, e aggiungile alla tabella delle procedure nel CLAUDE.md». Claude ti dice cosa copia e dove, e aspetta il tuo sì. L'app chiede il permesso di scrivere in `.claude/`: va consentito.
 
-A mano: copia le tre cartelle dentro `.claude/skills/` del vault (la cartella `.claude` è nascosta: nel Finder la vedi con Cmd + Maiusc + punto; su Windows, in Esplora file, «Visualizza», «Mostra», «Elementi nascosti»).
+A mano: copia le tre cartelle dentro `.claude/skills/` del vault (la cartella `.claude` è nascosta: nel Finder la vedi con Cmd + Maiusc + punto; su Windows di solito si vede già, se no in Esplora file, «Visualizza», «Mostra», «Elementi nascosti»).
 
 Per provarle apri una conversazione nuova nel vault e scrivi `/`: nel menu devono comparire. Se non compaiono, scrivi `/reload-skills`.
 

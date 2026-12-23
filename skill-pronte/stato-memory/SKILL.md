@@ -27,7 +27,7 @@ La struttura può essere a posto, con i file al posto giusto, e la memoria esser
 
 ## Passo 1 - Quanto sono pieni (sempre, prima di tutto)
 
-Se la persona chiede di provare su un'altra cartella (per esempio il `Vault di prova` della lezione), considera quella cartella come se fosse il vault. Gli appunti di Claude di quella cartella non esistono: dillo e misura solo le altre due memorie.
+Se la persona chiede di provare su un'altra cartella (per esempio il `Vault di prova` del modulo), considera quella cartella come se fosse il vault. Gli appunti di Claude di quella cartella non esistono: dillo e misura solo le altre due memorie.
 
 1. **Le istruzioni.** Conta le righe del `CLAUDE.md` del vault e di ogni file che richiama con `@` (con un comando: `wc -l`), e dai il totale che Claude carica a ogni sessione. Conta anche i `CLAUDE.md` dei progetti.
 2. **Gli appunti di Claude.** Il percorso della cartella lo trovi nelle tue istruzioni, nella parte sulla memoria automatica. Di solito è `~/.claude/projects/[nome-del-vault]/memory/`, dove il nome è il percorso del vault con un trattino al posto di ogni barra, spazio o punto. Conta le righe e i KB dell'indice `MEMORY.md` e quanti file ci sono. Se la cartella non c'è o è vuota, dillo: «Claude non ha ancora appunti automatici su questo vault». È normale.

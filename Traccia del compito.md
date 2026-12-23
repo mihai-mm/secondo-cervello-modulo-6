@@ -1,11 +1,11 @@
 # Traccia del compito
 
-Nelle prossime due settimane fai girare `/stato-vault` e `/stato-memory` sul tuo vault. Poi metti online una cosa tua: il sito, il mini-CRM o l'app che hai scelto. Prima di dare il link a qualcuno passa da `/controlla-sicurezza`. Poi mandami un'email con questo racconto **entro venerdì 4 dicembre alle 13:00**. Le leggo tutte.
+Fai girare `/stato-vault` e `/stato-memory` sul tuo vault. Poi metti online una cosa tua: il sito, il mini-CRM o l'app che hai scelto. Prima di dare il link a qualcuno passa da `/controlla-sicurezza`. Poi raccontami com'è andata con un'email. Non è obbligatorio, ma è compreso nel tuo percorso: la leggo e ti rispondo con le mie correzioni.
 
 Non deve essere perfetta: deve essere tua. Se ti sei fermato a metà, mandamela lo stesso e dimmi dove: mi serve anche quello.
 
 **A**: mihai@mihaimoraru.net
-**Oggetto**: Compito L5 · Secondo Cervello Agentico · Nome Cognome
+**Oggetto**: Compito Modulo 6 · Secondo Cervello Agentico · Nome Cognome
 
 Puoi chiedere a Claude di prepararla: «prepara la mia email del compito con la Traccia del compito». Compila lui le parti che trova nei tuoi diari e nelle note; le altre le scrivi tu. La copi e la mandi tu dalla tua posta.
 

@@ -2,7 +2,7 @@
 
 Il sito o l'app li scrive Claude, parlandoci. Per farli uscire dal tuo computer servono tre strumenti, ognuno con un compito solo. Questa scheda ti dice a cosa serve ognuno, quanto costa e quando ti serve. Non devi ricordarla: quando arrivi al momento di pubblicare, dalla a Claude e ti guida lui.
 
-Prezzi e condizioni sono quelli scritti sui siti ufficiali il 19 novembre 2026. Cambiano spesso: prima di pubblicare qualcosa di importante chiedi a Claude di ricontrollarli.
+Prezzi e condizioni vengono dai siti ufficiali e cambiano spesso: prima di pubblicare qualcosa di importante chiedi a Claude di ricontrollarli.
 
 ## Quale ti serve
 
@@ -11,11 +11,11 @@ Prezzi e condizioni sono quelli scritti sui siti ufficiali il 19 novembre 2026. 
 
 ## GitHub: la cassaforte del codice
 
-**Cosa fa.** Conserva il codice del tuo sito con tutte le sue versioni, come per il tuo vault con GitHub Desktop (il compito della Lezione 4, che oggi vedi dal vivo). Se una modifica rompe qualcosa, si torna alla versione di prima.
+**Cosa fa.** Conserva il codice del tuo sito con tutte le sue versioni, come per il tuo vault con GitHub Desktop (il compito del Modulo 5). Se una modifica rompe qualcosa, si torna alla versione di prima.
 
 **Quanto costa.** Gratis, anche per le copie private.
 
-**L'account.** Se hai fatto il compito della Lezione 4 ce l'hai già. Se no, lo crei da github.com/signup.
+**L'account.** Se hai fatto il compito del Modulo 5 ce l'hai già. Se no, lo crei da github.com/signup.
 
 **Da sapere.** Il codice del sito è una copia separata dal vault, nella sua cartella (`~/Desktop/_Progetti Sviluppo/nome-del-progetto/`). Tienila **privata**: è il modo più semplice per non mostrare per sbaglio qualcosa che non dovevi.
 
@@ -54,9 +54,9 @@ Due regole semplici:
 ## Il percorso, dall'idea al link
 
 1. **Costruisci sul computer.** Apri Claude nella cartella del progetto, fuori dal vault, e costruisci parlandoci. Guardi il risultato nel browser prima che sia online.
-2. **Salva su GitHub.** Con GitHub Desktop aggiungi la cartella del progetto e la pubblichi lasciando la spunta sulla copia privata, come hai fatto per il vault. Se ti blocchi, chiedi a Claude di guidarti.
-3. **Pubblica con Vercel.** Importi il progetto da GitHub e ottieni il link.
-4. **Se ci sono dati, collega Supabase.** Crei il progetto su Supabase, Claude prepara le tabelle e le regole di accesso, tu metti le chiavi nel file `.env` e nelle impostazioni di Vercel. Poi chiedi a Claude di ripubblicare: su Vercel le chiavi valgono solo dalla pubblicazione successiva.
+2. **Se ci sono dati, collega Supabase.** Crei il progetto e il tuo utente su Supabase, Claude prepara le tabelle e le regole di accesso, tu incolli l'indirizzo e la chiave pubblica nel file `config.js`. Il file `.env` e le impostazioni di Vercel servono solo se l'app ha una parte che lavora sul server: in quel caso, dopo aver messo le chiavi su Vercel, va ripubblicata.
+3. **Salva su GitHub.** Con GitHub Desktop aggiungi la cartella del progetto e la pubblichi lasciando la spunta sulla copia privata, come hai fatto per il vault. Se ti blocchi, chiedi a Claude di guidarti.
+4. **Pubblica con Vercel.** Importi il progetto da GitHub e ottieni il link.
 5. **Controlla prima di condividere.** Lancia `/controlla-sicurezza` prima di dare il link a qualcuno, e ogni volta che aggiungi una funzione che tocca i dati.
 
 Da qui in poi ogni modifica è una richiesta a Claude: lui cambia il codice, tu guardi il risultato, lo salvi su GitHub e Vercel lo mette online.

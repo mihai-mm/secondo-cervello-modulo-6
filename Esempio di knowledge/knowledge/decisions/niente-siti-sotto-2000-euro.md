@@ -3,7 +3,7 @@ tipo: decisione
 aggiornato: 2026-09-15
 ---
 
-# Da settembre 2026 niente siti sotto i 2.000 €
+# Niente siti sotto i 2.000 €
 
 **La decisione.** Bussola non accetta più lavori di sito sotto i 2.000 €.
 

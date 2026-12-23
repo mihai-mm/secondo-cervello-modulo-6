@@ -1,6 +1,6 @@
 ---
 tipo: home
-aggiornato: 2026-11-13
+aggiornato: 2026-12-18
 ---
 
 # Home - il vault di Bussola
@@ -12,4 +12,4 @@ aggiornato: 2026-11-13
 
 ## Aree
 
-Nessuna, per ora.
+- [[2-Areas/Bussola/Bussola|Bussola]]: l'agenzia, il team e le sue regole.

@@ -1,6 +1,6 @@
 ---
 tipo: strumento
-aggiornato: 2026-10-08
+aggiornato: 2026-11-12
 ---
 
 # Brevo

@@ -1,6 +1,6 @@
 ---
 tipo: profilo
-aggiornato: 2026-10-05
+aggiornato: 2026-09-14
 ---
 
 # Profilo - Alberto

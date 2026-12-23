@@ -21,13 +21,13 @@ Controlla che nel vault tutto sia al posto giusto e raggiungibile. È la gemella
 1. Controlla di essere nella cartella principale del vault: ci sono `CLAUDE.md`, `Home.md` e almeno `1-Projects/` (di solito anche le altre cartelle da `0-Inbox` a `4-Archives`). Se non li trovi, dillo e fermati: su una cartella qualsiasi non si inventano problemi.
 2. Il vault del corso è organizzato così, e i controlli lo danno per buono:
    - ogni progetto in `1-Projects/[Nome]/` (e ogni area in `2-Areas/[Nome]/`) ha `CLAUDE.md`, `MEMORY.md` e la mappa `[Nome].md`, che collega tutti i file della cartella;
-   - il diario sta in `attivita/`, un file per settimana (`2026-W47.md`), con `## Stato corrente` in cima;
+   - il diario sta in `attivita/`, un file per settimana (`2026-W51.md`), con `## Stato corrente` in cima;
    - `Home.md` collega ogni progetto e ogni area;
    - i file principali iniziano con un piccolo blocco (`tipo:` e `aggiornato:`).
    Se il vault è organizzato in un altro modo, chiedi alla persona come, con una domanda sola, e adatta i controlli.
 3. **Leggi solo dentro il vault.** Salta `.obsidian/`, `.claude/`, `.git/` e `_attachments/`. Per `Daily/` e per le aree private chiedi prima se vanno incluse.
-4. **Le cartelle delle lezioni** scaricate in `0-Inbox/` (per esempio `secondo-cervello-l5`) sono materiale del corso, con esempi inventati: non controllarne il contenuto. Contale come una voce sola fra i file fuori posto e chiedi se spostarle tutte insieme, per esempio in `3-Resources/Corsi/`, quando la persona ha finito di usarle.
-5. **Se la persona chiede di provare su un'altra cartella** (per esempio il `Vault di prova` della lezione), considera quella cartella come se fosse il vault: controlli e correzioni solo lì dentro.
+4. **Le cartelle dei moduli del corso** scaricate in `0-Inbox/` (per esempio `secondo-cervello-modulo-6`) sono materiale del corso, con esempi inventati: non controllarne il contenuto. Contale come una voce sola fra i file fuori posto e chiedi se spostarle tutte insieme, per esempio in `3-Resources/Corsi/`, quando la persona ha finito di usarle.
+5. **Se la persona chiede di provare su un'altra cartella** (per esempio il `Vault di prova` del modulo), considera quella cartella come se fosse il vault: controlli e correzioni solo lì dentro. Se il suo `LEGGIMI.md` dice in che giorno si ferma la storia, per i controlli sulle date usa quel giorno come «oggi».
 
 ## Cosa controlla
 

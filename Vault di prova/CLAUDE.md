@@ -1,6 +1,6 @@
 ---
 tipo: manuale
-aggiornato: 2026-11-13
+aggiornato: 2026-12-18
 ---
 
 # CLAUDE.md - Il secondo cervello di Bussola
@@ -29,7 +29,7 @@ Sei l'assistente di Alberto, titolare di Bussola, una piccola agenzia di marketi
 | `MEMORY.md` | le decisioni con il motivo e la fonte, gli insight, i numeri |
 | `[Nome del progetto].md` | la mappa del progetto: i link a tutti i suoi file |
 
-Il diario sta in `attivita/`, un file per settimana (`2026-W46.md`), con `## Stato corrente` in cima. Il diario racconta cosa è successo; MEMORY tiene le decisioni. Una decisione superata in MEMORY non si cancella: si marca «SUPERATA il AAAA-MM-GG» con il rimando alla nuova.
+Il diario sta in `attivita/`, un file per settimana (`2026-W51.md`), con `## Stato corrente` in cima. Il diario racconta cosa è successo; MEMORY tiene le decisioni. Una decisione superata in MEMORY non si cancella: si marca «SUPERATA il AAAA-MM-GG» con il rimando alla nuova.
 
 ## COME LAVORARE
 

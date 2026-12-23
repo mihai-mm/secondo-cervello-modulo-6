@@ -1,11 +1,11 @@
 ---
 tipo: documento
-aggiornato: 2026-10-16
+aggiornato: 2026-11-20
 ---
 
-# Modulo 2 - Contenuti (scheda operativa)
+# Incontro 2 - Contenuti (scheda operativa)
 
-Scheda riutilizzabile consegnata al team dopo il secondo incontro, il 16/10/2026.
+Scheda riutilizzabile consegnata al team dopo il secondo incontro, il 20/11/2026.
 
 ## In una frase
 
@@ -17,7 +17,7 @@ Un buon contenuto non parla di te: risolve un problema di chi legge.
 2. **Valore**: la risposta utile, concreta, in pochi punti.
 3. **Passo successivo**: cosa fare adesso (iscriviti, leggi, scrivici).
 
-## Esercizio del modulo
+## Esercizio dell'incontro
 
 Ogni persona prende un corso di Crescenda e scrive un post con la struttura sopra. Si rivedono insieme.
 
