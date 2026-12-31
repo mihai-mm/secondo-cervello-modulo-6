@@ -19,7 +19,7 @@ Il secondo cervello non vive solo del tuo lavoro: lo nutri anche con quello che 
 
 1. Prendi il link del video.
 2. Prova a leggere titolo, canale e trascrizione con gli strumenti che hai.
-3. Se non ci riesci (YouTube spesso blocca la lettura automatica), non insistere. Chiedi alla persona di incollarti la trascrizione e spiegale come si fa: «Apri il video su YouTube. Sotto il video clicca **...altro**, poi **Mostra trascrizione**. A destra compare il testo: selezionalo tutto, copialo e incollalo qui». Funziona su qualsiasi computer.
+3. Se non ci riesci (YouTube spesso blocca la lettura automatica), non insistere. Chiedi alla persona di incollarti la trascrizione e spiegale come si fa: «Apri il video su YouTube. Sotto il video clicca **...altro**, poi **Mostra trascrizione**. A destra compare il testo: selezionalo tutto, copialo e incollalo qui». Se la voce non c'è, quel video non ha la trascrizione: proponi un altro video, un articolo o un PDF.
 
 ## 2. La nota, in chat
 

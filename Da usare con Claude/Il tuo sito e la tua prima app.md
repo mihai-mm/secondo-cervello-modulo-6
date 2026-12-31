@@ -1,6 +1,8 @@
 # Il tuo sito e la tua prima app
 
-Nei video hai visto nascere il sito del Birrificio: struttura, design, modifiche a parole, poi online con un link. E poi un foglio di contatti diventare un'app vera, con i dati salvati in un database.
+Nei video hai visto nascere il sito del Birrificio: struttura, design, modifiche a parole. E poi un foglio di contatti che comincia a diventare un'app. Come metterli online, dove tenere i dati e come far entrare solo te lo spiegano le due guide scritte del modulo (lezioni 4 e 6): qui lo fai davvero, un passo alla volta.
+
+Nei video Mihai va veloce e lavora dentro il vault. Qui la strada è più lenta ma vedi ogni passaggio, e il codice sta fuori dal vault. I connettori di Supabase e Vercel non servono.
 
 Qui fai lo stesso con una cosa tua. Tre strade, scegli tu:
 
@@ -109,7 +111,7 @@ All'avvio: controlla di essere nella cartella del progetto (contiene `GUIDA.md`)
 2. **Descrivi.** Scrivi tu: chiedi alla persona di dire cosa vuole fare con l'app, con parole sue. Per esempio: «Ho questo foglio con i miei contatti e le trattative. Fammi un'app dove li vedo, ne aggiungo di nuovi, cambio lo stato di una trattativa e li cerco. Solo io posso entrare».
 3. **Il piano.** Prima di scrivere codice, proponi un piano corto: le tabelle, le schermate, l'accesso con password, e cosa farà la persona su Supabase. Aspetta il sì.
 4. **Le scelte.** Fai le domande che servono, una alla volta («lo stato della trattativa da un elenco fisso, Lead, Proposta, Negoziazione, Vinto, Perso, o libero?»). Costruire è una conversazione.
-5. **Supabase, il progetto.** Guida la persona a crearlo su supabase.com (entra con GitHub, **New project**, regione europea, la password del database la genera Supabase e la salva lei nel suo gestore di password: non in chat). Avvisa che un progetto gratuito si mette in pausa dopo una settimana senza uso, e si riattiva dal pannello.
+5. **Supabase, il progetto.** Guida la persona a crearlo su supabase.com (entra con GitHub, **New project**, una regione dell'Unione Europea, per esempio Francoforte, la password del database la genera Supabase e la salva lei nel suo gestore di password: non in chat). Avvisa che un progetto gratuito si mette in pausa dopo una settimana senza uso, e si riattiva dal pannello.
 6. **L'accesso solo per te.** Guida la persona: in **Authentication**, **Users**, **Add user**, crea il suo utente con email e password; poi, nelle impostazioni dell'accesso, spegne **Allow new users to sign up**, così nessun altro può registrarsi. Falle copiare l'identificativo del suo utente (**User UID**, nella stessa pagina): non è una chiave, serve per le regole del punto dopo.
 7. **Le tabelle e le regole.** Scrivi il codice SQL che crea le tabelle, attiva le regole di accesso (RLS) su ognuna e dà lettura e scrittura solo a quell'utente (regola con `auth.uid()` uguale al suo identificativo; se deve entrare anche un collega, l'elenco dei loro), compresi i permessi (GRANT) per il ruolo `authenticated`. Non basta «chiunque abbia fatto l'accesso»: `/controlla-sicurezza` lo segnalerebbe. Mettilo in un file `supabase.sql` nella cartella, spiegalo in tre righe e chiedi alla persona di incollarlo in **SQL Editor** su Supabase e premere **Run**. Se compare un errore, fattelo incollare.
 8. **La chiave pubblica.** Chiedi alla persona di aprire **Project Settings**, **API Keys**, e di copiare l'indirizzo del progetto e la chiave **publishable**. Prepara un file `config.js` con due righe da completare, e dille di incollarle lei, salvando il file. La chiave **secret** non serve: non va copiata.
@@ -120,15 +122,17 @@ All'avvio: controlla di essere nella cartella del progetto (contiene `GUIDA.md`)
 
 ### Online
 
-1. **Su GitHub.** Prima crea un file `.gitignore` che esclude i file con le chiavi segrete (`.env*`) e i file di sistema (`.DS_Store`). Poi guida la persona in GitHub Desktop: **File**, **Add Local Repository**, sceglie la cartella del progetto (se dice che non è un repository, **create a repository** lì), poi **Publish repository** lasciando la spunta su **Keep this code private**.
-2. **Su Vercel.** La persona entra su vercel.com con **Continue with GitHub**, poi **Add New**, **Project**, sceglie la copia appena pubblicata e preme **Deploy**. Se Vercel chiede di dargli accesso alla copia su GitHub, va consentito solo per quella.
-3. **Il link.** Dopo un minuto c'è un indirizzo che finisce con `.vercel.app`: la persona lo apre, anche dal telefono. Scrivilo in «Dove sei».
-4. **Ogni modifica, da qui in poi**: la chiedi a Claude, la guardi nel browser, la salvi con GitHub Desktop (**Commit**, poi **Push origin**) e Vercel la mette online da solo.
-5. Ricorda in una riga: il piano gratuito di Vercel è per uso personale; per il sito della sua attività serve il piano Pro (vedi la scheda).
+1. **Cosa va online e cosa no.** Con le pagine semplici Vercel pubblica tutto quello che trova nella cartella: chi conosce il nome di un file lo può scaricare, anche se l'app ha la password. Prima di pubblicare crea un file `.gitignore` che esclude le chiavi segrete (`.env*`), i file di sistema (`.DS_Store`), i fogli e i dati (`*.xlsx`, `*.xls`, `*.csv`, `*.numbers`, `*.sql`) e i materiali di lavoro (`GUIDA.md`, `Traccia del compito.md`, `Gli strumenti per mettere online.md`). Poi elenca alla persona i file che andranno online, uno per uno, e aspetta il sì: se nell'elenco c'è un foglio, un documento o un nome di cliente, fermati e toglilo.
+2. **Il primo controllo.** Chiedi alla persona di lanciare `/controlla-sicurezza` adesso, prima di pubblicare: il sito è raggiungibile da chiunque appena è online, anche se il link non l'ha ancora dato a nessuno. Se trova un problema grave, si sistema prima di andare avanti.
+3. **Su GitHub.** Guida la persona in GitHub Desktop: **File**, **Add Local Repository**, sceglie la cartella del progetto (se dice che non è un repository, **create a repository** lì), poi **Publish repository** lasciando la spunta su **Keep this code private**.
+4. **Su Vercel.** La persona entra su vercel.com con **Continue with GitHub**, poi **Add New**, **Project**, sceglie la copia appena pubblicata e preme **Deploy**. Se Vercel chiede di dargli accesso alla copia su GitHub, va consentito solo per quella. Se dopo un **Push** il sito non si aggiorna, controlla con quale email sono firmate le modifiche: da una copia privata, con il piano gratuito, Vercel pubblica solo quelle fatte con l'account GitHub del titolare dell'account Vercel.
+5. **Il link.** Dopo un minuto c'è un indirizzo che finisce con `.vercel.app`: la persona lo apre, anche dal telefono. Scrivilo in «Dove sei».
+6. **Ogni modifica, da qui in poi**: la chiedi a Claude, la guardi nel browser, la salvi con GitHub Desktop (**Commit**, poi **Push origin**) e Vercel la mette online da solo.
+7. Ricorda in una riga: il piano gratuito di Vercel è per uso personale; per il sito della sua attività serve il piano Pro. E con il piano gratuito Vercel può usare i contenuti caricati per addestrare la sua AI, finché la persona non lo spegne nelle impostazioni del suo account: chiedile se vuole farlo e guidala (vedi la scheda).
 
 ### Prima di dare il link: `/controlla-sicurezza`
 
-Scrivi tu: chiedi alla persona di lanciare `/controlla-sicurezza` nella cartella del progetto. Se la skill non compare, va installata prima (Parte A, punto 4): la persona torna in una conversazione aperta nel vault, dove c'è la cartella del modulo, e poi rientra qui. Per l'app, i dati veri entrano solo dopo un controllo senza problemi gravi.
+Scrivi tu: chiedi alla persona di rilanciare `/controlla-sicurezza` nella cartella del progetto, questa volta con il link: così guarda anche il sito vero. Per l'app, prova con lei dal link: entra, aggiunge un contatto inventato, ricarica la pagina e controlla che ci sia ancora. Se la skill non compare, va installata prima (Parte A, punto 4): la persona torna in una conversazione aperta nel vault, dove c'è la cartella del modulo, e poi rientra qui. Per l'app, i dati veri entrano solo dopo un controllo senza problemi gravi.
 
 ### Una modifica a voce (facoltativo)
 

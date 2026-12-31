@@ -1,6 +1,6 @@
 # Esempio di knowledge
 
-È il cassetto di Alberto, il titolare di Bussola, a tre mesi dall'inizio. Lo hai visto nei video: la parte del secondo cervello che cresce con il lavoro, cioè quello che Alberto impara e che vale per tutti i clienti, non per uno solo.
+È il cassetto di Alberto, il titolare di Bussola, a tre mesi dall'inizio. Ne parla la prima lezione: la parte del secondo cervello che cresce con il lavoro, cioè quello che Alberto impara e che vale per tutti i clienti, non per uno solo.
 
 Nel tuo vault sta in `_claude/knowledge/`, accanto a `PROFILO.md`, `SOUL.md` e `STYLE.md`. Questa cartella è solo un esempio: **non copiarla nel tuo vault così com'è**, sono dati inventati. La guida «Il tuo secondo cervello in ordine» ti aiuta a creare i tuoi cassetti e a scrivere la prima voce di ognuno.
 

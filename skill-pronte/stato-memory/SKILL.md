@@ -52,7 +52,8 @@ Poi chiedi da dove partire: dal rosso, da un progetto preciso, oppure da tutto.
 2. **Decisioni superate non segnate**: si segnano «SUPERATA il AAAA-MM-GG», con il rimando a quella nuova, senza cancellarle. Se la nuova **precisa** la vecchia senza sostituirla, la vecchia resta valida.
 3. **Lo stato nel posto sbagliato**: sezioni come «a che punto siamo», «prossimi passi», «da fare». Sono fotografie che invecchiano: il loro posto è `## Stato corrente`, in cima al diario più recente in `attivita/`. Se il diario non c'è, chiedi dove metterle.
 4. **Voci troppo lunghe**: una decisione si dice in poche righe, con il perché. Il come (i passaggi, i dettagli) va nel diario o in un documento del progetto: proponi la versione corta e dove spostare il resto.
-5. **Cose che valgono per tutti i clienti**: se nel vault c'è `_claude/knowledge/`, proponi di spostarle lì, nel cassetto giusto.
+5. **Numeri e fatti rimasti indietro**: confronta il `MEMORY.md` con il `CLAUDE.md` del progetto e con il diario più recente. Se dicono cose diverse (per esempio quanti incontri sono stati fatti), mostra le due fonti e chiedi quale vale.
+6. **Cose che valgono per tutti i clienti**: se nel vault c'è `_claude/knowledge/`, proponi di spostarle lì, nel cassetto giusto.
 
 **Nell'indice degli appunti di Claude:**
 
@@ -70,7 +71,7 @@ Poi chiedi da dove partire: dal rosso, da un progetto preciso, oppure da tutto.
 
 1. Porta la lista con i numeri: «2 decisioni in contrasto, 1 sezione di stato da spostare, l'indice degli appunti a 230 righe».
 2. Chiedi se preferisce una modifica alla volta o un gruppo di modifiche simili approvate insieme.
-3. Prima di una modifica grande (un file accorciato di molto): se il vault è su GitHub ogni versione resta e si recupera; se non lo è, proponi prima una copia del file in `4-Archives/`.
+3. Prima di una modifica grande (un file accorciato di molto): se il vault è su GitHub, chiedi prima un Commit e un Push, così la versione di adesso si recupera; se non lo è, proponi prima una copia del file in `4-Archives/`.
 4. Applica solo quello che la persona conferma. Dopo ogni gruppo di modifiche rimisura e mostra il prima e il dopo.
 
 ## Alla fine

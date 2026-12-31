@@ -1,6 +1,6 @@
 # Skill pronte
 
-Quattro skill già scritte. Ognuna è una cartella con dentro `SKILL.md`: le istruzioni che Claude segue. Non installano programmi e non mandano i tuoi file a nessun servizio.
+Quattro skill già scritte. Ognuna è una cartella con dentro `SKILL.md`: le istruzioni che Claude segue. Non installano programmi. Quello che Claude legge mentre le segue passa da Claude, come in ogni conversazione.
 
 | Skill | Cosa fa | Dove si installa |
 |---|---|---|

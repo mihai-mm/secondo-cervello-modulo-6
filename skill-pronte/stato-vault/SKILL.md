@@ -7,7 +7,7 @@ description: >
   file senza il blocco iniziale. Porta la lista e propone le correzioni,
   una alla volta o a gruppi, solo con il tuo sì. Usala quando dici "stato
   vault", "controlliamo il vault", "facciamo manutenzione", oppure /stato-vault.
-  Cadenza: ogni settimana o due.
+  Cadenza: ogni tre settimane, o una volta al mese.
 ---
 
 # /stato-vault - Il check-up della struttura
@@ -57,4 +57,4 @@ Controlla che nel vault tutto sia al posto giusto e raggiungibile. È la gemella
 
 ## Alla fine
 
-Tre righe: cosa è stato sistemato, cosa resta in sospeso e perché. Poi: «Rilancia /stato-vault ogni settimana o due: è come riordinare la scrivania. Per controllare cosa c'è scritto nei file c'è /stato-memory».
+Tre righe: cosa è stato sistemato, cosa resta in sospeso e perché. Poi: «Rilancia /stato-vault ogni tre settimane, o una volta al mese: è come riordinare la scrivania. Per controllare cosa c'è scritto nei file c'è /stato-memory».

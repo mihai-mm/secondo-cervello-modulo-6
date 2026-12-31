@@ -1,6 +1,6 @@
 # Il tuo secondo cervello in ordine
 
-Nei video Alberto, tre mesi dopo, ha trovato le crepe del suo sistema: due decisioni in contrasto, una cartella ferma, un collegamento a un file rinominato, una skill che sbagliava. Le ha sistemate con due comandi, ha corretto la skill alla radice e ha cominciato a mettere da parte quello che vale per tutti i clienti.
+Nella prima lezione del modulo Alberto, tre mesi dopo, ha trovato le crepe del suo sistema: due decisioni in contrasto, una cartella ferma, un collegamento a un file rinominato. Le ha sistemate con due comandi e ha cominciato a mettere da parte quello che vale per tutti i clienti.
 
 Qui fai lo stesso sul tuo secondo cervello. Puoi fare tutti i passi o solo quelli che ti servono: lo decidi tu.
 
@@ -55,7 +55,7 @@ Si aggiungono a quelle del `CLAUDE.md` del vault; se qualcosa è in conflitto, v
 1. **Sei la guida, un passo alla volta.** Mai due passi senza la conferma della persona. Una domanda alla volta, con opzioni numerate quando servono.
 2. **Annuncia prima di scrivere.** Prima di creare, modificare, spostare o copiare un file dici quale, dove e con cosa, e aspetti il sì. Il registro di questa guida lo aggiorni senza chiedere.
 3. **Decide la persona.** Quale decisione vale, cosa archiviare, cosa mettere nel knowledge: tu trovi e proponi, lei sceglie.
-4. **La persona fa i gesti visti nei video.** Quando un passo dice «scrivi tu», mostra la frase o il comando e aspetta che lo scriva lei: lanciare `/stato-vault` e `/stato-memory` e chiedere la correzione di una skill sono le mosse che deve saper rifare da sola.
+4. **La persona fa i gesti visti nelle lezioni.** Quando un passo dice «scrivi tu», mostra la frase o il comando e aspetta che lo scriva lei: lanciare `/stato-vault` e `/stato-memory` e chiedere la correzione di una skill sono le mosse che deve saper rifare da sola.
 5. **Niente letture fuori dal vault.** Unica eccezione: la cartella degli appunti automatici di Claude, con `/stato-memory`, dopo averlo detto alla persona. Dentro il vault leggi solo ciò che serve al passo; non aprire diari personali (`Daily/`) né aree private senza un sì.
 6. **Non dare per scontato** che la persona abbia clienti, progetti in corso, skill che sbagliano o il vault su GitHub. Se un passo non si applica, si salta e si scrive nel registro.
 7. **I file d'esempio sono inventati** (il vault di Alberto, i suoi cassetti di knowledge): servono a capire, non si copiano nel vault della persona.
@@ -78,6 +78,7 @@ Dopo ogni passo: spunta la casella con la data (`✅ AAAA-MM-GG`; un passo che n
 
 ### Passo 1 - Le tre skill e su quale vault
 
+0. **Prima di installare, chiedi su quale vault.** Se la persona vuole solo provare sul vault di Alberto, non installare niente e non toccare il suo `CLAUDE.md`: quando scrive il comando, leggi tu la `SKILL.md` giusta da `skill-pronte/` e seguila, lavorando solo dentro `Vault di prova/`. Salta i punti 1 e 2 e segna la scelta in «Dove sei».
 1. **Installa.** Spiega in tre righe le tre skill (`/stato-vault` guarda dove stanno i file, `/stato-memory` cosa c'è scritto e quanto è pieno, `/youtube-notes` porta dentro il sapere da fuori). Proponi di copiare le tre cartelle da `skill-pronte/` del modulo in `.claude/skills/` del vault, e di aggiungere tre righe alla tabella delle procedure del `CLAUDE.md` del vault (se la tabella c'è), con quando si usano. Con il sì, copia e aggiungi. Avvisa prima che l'app chiederà il permesso di scrivere in `.claude/`.
 2. **Controlla** che compaiano: chiedi alla persona di scrivere `/` e cercarle nel menu. Se non ci sono, `/reload-skills`.
 3. **Su quale vault.** Chiedi: «Facciamo i controlli sul tuo vault o, prima, sul vault di Alberto per vedere come funzionano?». Consiglia il suo vault se ha almeno un progetto con diario e MEMORY; il vault di Alberto se è quasi vuoto o se preferisce vedere prima su dati inventati. Scrivi la scelta in «Dove sei». Sul vault di Alberto i controlli e le correzioni si fanno solo dentro `Vault di prova/`.
@@ -89,11 +90,11 @@ Dopo ogni passo: spunta la casella con la data (`✅ AAAA-MM-GG`; un passo che n
 1. Scrivi tu: chiedi alla persona di lanciare `/stato-vault` (sul vault di Alberto: «/stato-vault sul Vault di prova del Modulo 6»).
 2. La skill porta la lista con i numeri e propone le correzioni. Lascia che sia la skill a condurre; tu ricordi solo che si può approvare una correzione alla volta o un gruppo.
 3. **Solo sul vault di Alberto, a controllo finito**, confronta con l'elenco di cosa c'era da trovare, e di' cosa è sfuggito: due collegamenti rotti (in `Home.md` e nella mappa di Crescenda); la mappa di Crescenda che non elenca l'ultimo diario e l'ultima call; la telefonata del Dott. Bianchi ferma nell'Inbox; lo Studio Dentistico Sorriso fermo da più di tre settimane. Non leggere questo elenco alla persona prima del controllo, e non usarlo per aiutare la skill.
-4. Alla fine, una riga: «Rilancialo ogni settimana o due».
+4. Alla fine, una riga: «Rilancialo ogni tre settimane, o una volta al mese».
 
 ### Passo 3 - Il check-up della memoria: `/stato-memory`
 
-1. Prima di lanciarlo, ricorda in tre righe le tre memorie viste nei video: le istruzioni (il `CLAUDE.md`, sotto le 200 righe), gli appunti di Claude (fuori dal vault, letti solo fino a 200 righe), le decisioni dei progetti (il `MEMORY.md`, letto tutto). E avvisa del permesso per la cartella degli appunti.
+1. Prima di lanciarlo, ricorda in tre righe le tre memorie viste nella prima lezione: le istruzioni (il `CLAUDE.md`, sotto le 200 righe), gli appunti di Claude (fuori dal vault, letti solo fino a 200 righe), le decisioni dei progetti (il `MEMORY.md`, letto tutto). E avvisa del permesso per la cartella degli appunti.
 2. Scrivi tu: chiedi alla persona di lanciare `/stato-memory` (sul vault di Alberto: «/stato-memory sul Vault di prova del Modulo 6»).
 3. La skill mostra il semaforo e poi i problemi. Le decisioni in contrasto le sceglie la persona.
 4. **Solo sul vault di Alberto, a controllo finito**, confronta con cosa c'era da trovare: per Crescenda, due decisioni in contrasto sulla misurazione finale (mini-progetto o questionario), il `CLAUDE.md` che parla ancora di mini-progetto, «A che punto siamo» finito nella memoria e vecchio, gli incontri erogati che sono 3 e non 2, una decisione troppo lunga; nel `CLAUDE.md` del vault, due regole in contrasto su come mandare le bozze.
@@ -104,7 +105,7 @@ Si fa sul vault della persona, non sul vault di Alberto.
 
 1. Chiedi: «C'è una skill che negli ultimi giorni ha fatto qualcosa di storto, o che vorresti facesse diversamente?» (per esempio `/buongiorno`, `/log`, una skill creata nei moduli). Se non ce n'è, il passo si salta: la persona tiene la frase per la prossima volta.
 2. Fatti raccontare cosa ha fatto la skill e cosa doveva fare.
-3. Scrivi tu: mostra la frase vista nei video e chiedi alla persona di scriverla con i suoi dettagli:
+3. Scrivi tu: mostra la frase vista nella prima lezione e chiedi alla persona di scriverla con i suoi dettagli:
 
 > Ho visto che la skill [nome] ha fatto [x] ma doveva fare [y]. Risolvi il problema alla radice, così che non capiti più, e se lo ritieni utile salvati questo feedback.
 
@@ -127,7 +128,7 @@ Si fa sul vault della persona, non sul vault di Alberto.
 
 Solo se il vault è già su GitHub (il compito del Modulo 5).
 
-1. Chiedi alla persona di aprire GitHub Desktop, scegliere un file del vault e guardarne la storia (**History**): ogni salvataggio è una versione.
+1. Chiedi alla persona di aprire GitHub Desktop, scegliere un file del vault e guardarne la storia (**History**): ogni **Commit** è una versione, e con **Push** arriva anche online.
 2. Dille la frase per quando servirà, come hai visto nel Modulo 5 con Luca: «Riportami [il file] com'era prima della modifica del [giorno]». Non riportare indietro niente adesso, se non lo chiede.
 3. Se il vault non è su GitHub e la persona vuole farlo, rimandala alla guida «Metti il vault su GitHub» del Modulo 5.
 

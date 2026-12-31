@@ -1,6 +1,6 @@
 # Secondo Cervello Agentico - Modulo 6
 
-Benvenuto. Qui trovi il materiale del Modulo 6, l'ultimo del corso: **il tuo secondo cervello che cresce, e il tuo sito**. È quello che hai visto nei video con Alberto: tenere in ordine un sistema che usi ogni giorno, far migliorare le skill con il lavoro, mettere da parte quello che vale per tutti i clienti. E poi uscire dal vault per costruire: il sito del Birrificio e un foglio di contatti diventato un'app.
+Benvenuto. Qui trovi il materiale del Modulo 6, l'ultimo del corso: **il tuo secondo cervello che cresce, e il tuo sito**. È quello che hai visto nelle lezioni con Alberto: tenere in ordine un sistema che usi ogni giorno, far migliorare le skill con il lavoro, mettere da parte quello che vale per tutti i clienti. E poi uscire dal vault per costruire: il sito del Birrificio e un foglio di contatti diventato un'app.
 
 Due strade, indipendenti: mettere in ordine il tuo secondo cervello, e fare il tuo sito o la tua prima app. Le fai tutte e due o una sola, nell'ordine che vuoi: decidi tu.
 
@@ -14,7 +14,7 @@ Due strade, indipendenti: mettere in ordine il tuo secondo cervello, e fare il t
 
 Claude ti dice cosa scarica e dove lo mette, aspetta il tuo sì e poi ti guida lui, un passo alla volta.
 
-> Per Claude: scarica questa repo dentro `0-Inbox/` del vault (con `git clone` o con lo ZIP), annunciando prima cosa fai e aspettando il sì. Se la cartella aperta non è un vault, dillo e chiedi: aprire il vault, oppure, se non ne ha ancora uno, scaricare qui e lavorare nella cartella del modulo. Poi leggi `INIZIA QUI.md` nella cartella scaricata e seguilo.
+> Per Claude: scarica questa repo dentro `0-Inbox/` del vault con lo ZIP (non con `git clone`: il vault potrebbe essere già collegato a GitHub, e una copia dentro l'altra crea confusione), annunciando prima cosa fai e aspettando il sì. Se la cartella aperta non è un vault, dillo e chiedi: aprire il vault, oppure, se non ne ha ancora uno, scaricare qui e lavorare nella cartella del modulo. Poi leggi `INIZIA QUI.md` nella cartella scaricata e seguilo.
 
 **Se preferisci farlo a mano (3 mosse).**
 
@@ -39,7 +39,7 @@ Non hai un vault? Apri l'app di Claude direttamente nella cartella del modulo e 
 - **`Gli strumenti per mettere online.md`**: GitHub, Vercel e Supabase, a cosa servono, quanto costano e dove vanno le chiavi. Da leggere prima di pubblicare.
 - **`Traccia del compito.md`**: il compito per casa e l'email da mandare.
 - **`Esempio di knowledge/`**: i quattro cassetti di Alberto, con un esempio ciascuno. Servono a capire come sono fatti: i tuoi li crei con la guida.
-- **`Vault di prova/`**: il vault di Alberto tre mesi dopo, con le crepe che hai visto nei video. Per provare le skill di pulizia senza toccare il tuo.
+- **`Vault di prova/`**: il vault di Alberto tre mesi dopo, con le crepe di cui parla la prima lezione. Per provare le skill di pulizia senza toccare il tuo.
 - **`mini-crm-partenza.xlsx`**: il foglio da cui parte il mini-CRM, con dati inventati.
 
 ## Il compito per casa

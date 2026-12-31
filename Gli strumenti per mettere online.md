@@ -25,6 +25,10 @@ Prezzi e condizioni vengono dai siti ufficiali e cambiano spesso: prima di pubbl
 
 **Quanto costa.** C'è un piano gratuito (si chiama Hobby), ma **solo per uso personale o non commerciale**: lo dicono le condizioni di Vercel. Va benissimo per imparare, per provare e per i progetti tuoi. Il sito della tua attività o un'app che usi per lavoro sono un uso commerciale: per quelli Vercel chiede il piano Pro, 20 dollari al mese più IVA. Prima di pubblicare il sito vero chiedi a Claude di verificare le condizioni aggiornate e se ci sono alternative gratuite che permettono l'uso commerciale.
 
+**I tuoi contenuti e l'AI.** Con il piano gratuito Vercel può usare quello che carichi per addestrare i suoi modelli di AI e condividerlo con altre aziende per lo stesso scopo. Si spegne dalle impostazioni dell'account. Con il piano Pro a pagamento è spento in partenza.
+
+**I dati dei clienti.** Il contratto sul trattamento dei dati (DPA) c'è solo dal piano Pro in su: se nell'app passano dati di clienti, serve quello.
+
 **L'account.** Da vercel.com, con «Continue with GitHub»: entri con il tuo account GitHub, senza creare un'altra password, e Vercel vede subito le tue copie su GitHub.
 
 **Da sapere.** Il link che ti dà Vercel finisce con `.vercel.app`. Se vuoi un indirizzo tuo (per esempio `www.latuaattivita.it`), si collega dalle impostazioni del progetto: chiedi a Claude di guidarti.
@@ -33,11 +37,15 @@ Prezzi e condizioni vengono dai siti ufficiali e cambiano spesso: prima di pubbl
 
 **Cosa fa.** È il database: il posto dove l'app tiene contatti, clienti, ordini. Pensalo come un foglio Google fatto per le app. Gestisce anche l'accesso con password, se l'app deve essere solo tua o del tuo team.
 
-**Quanto costa.** Il piano gratuito comprende 2 progetti attivi e 500 MB di dati, che per un mini-CRM sono tantissimi. Un progetto gratuito **si mette in pausa dopo una settimana senza uso**: si riattiva dal pannello di Supabase, i dati restano.
+**Quanto costa.** Il piano gratuito comprende 2 progetti attivi e 500 MB di dati, che per un mini-CRM sono tantissimi. Un progetto gratuito **si mette in pausa dopo una settimana senza uso**: si riattiva dal pannello di Supabase, i dati restano (hai un anno di tempo per riattivarlo).
 
 **L'account.** Da supabase.com, accedendo con GitHub.
 
 **Da sapere: le regole di accesso.** Ogni tabella di Supabase va protetta con delle regole che dicono chi può leggere e modificare i dati. Senza regole, **chiunque abbia il link della tua app può leggere e cambiare i dati**, compresi quelli dei tuoi clienti. È uno dei primi controlli che fa `/controlla-sicurezza`, insieme a un'altra cosa: se l'app ha l'accesso con password, la registrazione deve essere chiusa, altrimenti chiunque si crea un account ed entra.
+
+**Le copie di sicurezza.** Il piano gratuito non le fa. Ogni tanto esporta i dati dal pannello: la copia del codice su GitHub non contiene i tuoi contatti.
+
+**Le email dell'app.** Il recupero della password via email ha un limite di 2 invii all'ora, su tutti i piani, finché non colleghi un tuo servizio per l'invio. Se entri solo tu non è un problema.
 
 ## Le chiavi: cosa sono e dove vanno
 
